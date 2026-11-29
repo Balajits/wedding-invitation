@@ -130,7 +130,7 @@ export const weddingData: WeddingData = {
       art: "wedding",
       contentPosition: "bottom",
       timeline: [
-        { title: "Nandhi Hoom(rituals)", icon: "welcome", start: "2026-12-14T07:00:00+05:30" },
+        { title: "Naandhi Hoom(rituals)", icon: "welcome", start: "2026-12-14T07:00:00+05:30" },
         { title: "Breakfast", icon: "Hamburger", start: "2026-12-14T07:30:00+05:30" },
         { title: "Groom Welcome", icon: "PartyPopper", start: "2026-12-14T09:00:00+05:30" },
         { title: "Wedding", icon: "Heart", start: "2026-12-14T09:30:00+05:30" },
